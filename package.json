@@ -1,18 +1,51 @@
 {
   "name": "nuxt",
-  "type": "module",
   "private": true,
+  "type": "module",
   "scripts": {
     "build": "nuxt build",
+    "codegen": "graphql-codegen --config codegen.ts",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
+    "postinstall": "nuxt prepare",
+    "lint:eslint:fix": "eslint . --cache --fix",
+    "lint:prettier:write": "prettier --write .",
+    "lint:stylelint:fix": "stylelint --cache --fix \"./**/*.{css,scss,vue}\"",
+    "prepare": "husky",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "typecheck": "nuxt typecheck"
   },
   "dependencies": {
+    "graphql": "16.14.2",
     "nuxt": "^4.5.0",
     "vue": "^3.5.40",
     "vue-router": "^5.2.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9",
+    "@graphql-codegen/cli": "7.2.0",
+    "@graphql-codegen/client-preset": "6.1.0",
+    "@graphql-typed-document-node/core": "3.2.0",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "20.19.43",
+    "eslint": "^9",
+    "eslint-plugin-simple-import-sort": "^12",
+    "eslint-plugin-unicorn": "^57",
+    "eslint-plugin-vue": "^10",
+    "globals": "^16",
+    "husky": "^9",
+    "lint-staged": "^15",
+    "postcss-html": "^1",
+    "prettier": "^3",
+    "prettier-plugin-tailwindcss": "^0.8",
+    "sort-package-json": "^2",
+    "stylelint": "^16",
+    "stylelint-config-standard-scss": "^13",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
+    "typescript-eslint": "^8",
+    "vue-eslint-parser": "^10",
+    "vue-tsc": "^3.3.8"
   },
   "packageManager": "pnpm@9.12.3+sha512.cce0f9de9c5a7c95bef944169cc5dfe8741abfb145078c0d508b868056848a87c81e626246cb60967cbd7fd29a6c062ef73ff840d96b3c86c40ac92cf4a813ee"
 }

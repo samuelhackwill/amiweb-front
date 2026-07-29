@@ -6,6 +6,9 @@
 .cache
 dist
 
+# graphql-codegen output
+app/types/generated
+
 # Node dependencies
 node_modules
 

@@ -1,0 +1,26 @@
+{
+  // Run all available fixers on save
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "always",
+    "source.fixAll.eslint": "always" // ensure ESLint fixes are applied
+  },
+
+  // Format file automatically on save
+  "editor.formatOnSave": true,
+
+  // Use Prettier as the formatter
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "prettier.enable": true, // enable Prettier extension
+  "prettier.requireConfig": true, // only run Prettier if a config file exists
+
+  // Enable ESLint for these file types
+  "eslint.validate": ["javascript", "typescript", "vue"],
+
+  // Auto-update imports when files are moved
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+
+  // Prefer non-relative imports when auto-importing
+  "typescript.preferences.importModuleSpecifier": "non-relative",
+  "javascript.preferences.importModuleSpecifier": "non-relative"
+}

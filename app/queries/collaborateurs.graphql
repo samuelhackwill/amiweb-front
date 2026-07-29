@@ -1,0 +1,10 @@
+query Collaborateurs {
+  collaborateurs {
+    documentId
+    nom
+    prenom
+    type
+    joinedAt
+    leftAt
+  }
+}
